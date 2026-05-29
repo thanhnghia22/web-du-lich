@@ -1,0 +1,147 @@
+web-du-lich/
+├── public/
+│   ├── images/                  # Ảnh tĩnh dùng trực tiếp
+│   ├── icons/                   # Icon tĩnh
+│   └── favicon.ico              # Biểu tượng tab web
+│
+├── src/
+│   ├── assets/                  # Tài nguyên dùng trong code
+│   │   ├── images/              # Ảnh banner, ảnh địa điểm...
+│   │   ├── icons/               # Icon import vào component
+│   │   └── data/                # Dữ liệu giả nếu chưa dùng API
+│   │       ├── destinations.js
+│   │       └── tours.js
+│   │
+│   ├── components/              # Thành phần dùng lại nhiều nơi
+│   │   ├── common/              # Component dùng chung toàn web
+│   │   │   ├── Button/
+│   │   │   │   ├── Button.jsx
+│   │   │   │   └── Button.css
+│   │   │   ├── Input/
+│   │   │   │   ├── Input.jsx
+│   │   │   │   └── Input.css
+│   │   │   ├── Modal/
+│   │   │   │   ├── Modal.jsx
+│   │   │   │   └── Modal.css
+│   │   │   └── Loading/
+│   │   │       ├── Loading.jsx
+│   │   │       └── Loading.css
+│   │   │
+│   │   ├── layout/              # Thành phần khung bố cục
+│   │   │   ├── Header/
+│   │   │   │   ├── Header.jsx
+│   │   │   │   └── Header.css
+|   |   |   |
+|   |   |   ├──  Hero/
+|   |   |   |   ├──Hero.jsx
+|   |   |   |   └──Hero.css
+|   |   |   |
+│   │   │   ├── Navbar/
+│   │   │   │   ├── Navbar.jsx
+│   │   │   │   └── Navbar.css
+│   │   │   ├── Footer/
+│   │   │   │   ├── Footer.jsx
+│   │   │   │   └── Footer.css
+│   │   │   └── Sidebar/
+│   │   │       ├── Sidebar.jsx
+│   │   │       └── Sidebar.css
+│   │   │
+│   │   └── features/            # Component theo chức năng
+│   │       ├── destinations/
+│   │       │   ├── DestinationCard.jsx
+│   │       │   ├── DestinationList.jsx
+│   │       │   └── DestinationFilter.jsx
+│   │       ├── tours/
+│   │       │   ├── TourCard.jsx
+│   │       │   └── TourList.jsx
+│   │       ├── bookings/
+│   │       │   ├── BookingForm.jsx
+│   │       │   └── BookingInfo.jsx
+│   │       └── reviews/
+│   │           ├── ReviewCard.jsx
+│   │           └── ReviewForm.jsx
+│   │
+│   ├── pages/                   # Mỗi trang lớn của website
+│   │   ├── Home/
+│   │   │   ├── Home.jsx
+│   │   │   └── Home.css
+│   │   ├── Destinations/
+│   │   │   ├── Destinations.jsx
+│   │   │   └── Destinations.css
+│   │   ├── DestinationDetail/
+│   │   │   ├── DestinationDetail.jsx
+│   │   │   └── DestinationDetail.css
+│   │   ├── Tours/
+│   │   │   ├── Tours.jsx
+│   │   │   └── Tours.css
+│   │   ├── Booking/
+│   │   │   ├── Booking.jsx
+│   │   │   └── Booking.css
+│   │   ├── About/
+│   │   │   ├── About.jsx
+│   │   │   └── About.css
+│   │   ├── Contact/
+│   │   │   ├── Contact.jsx
+│   │   │   └── Contact.css
+│   │   ├── Login/
+│   │   │   ├── Login.jsx
+│   │   │   └── Login.css
+│   │   ├── Register/
+│   │   │   ├── Register.jsx
+│   │   │   └── Register.css
+│   │   ├── Profile/
+│   │   │   ├── Profile.jsx
+│   │   │   └── Profile.css
+│   │   └── Admin/
+│   │       ├── Dashboard.jsx
+│   │       ├── ManageDestinations.jsx
+│   │       ├── ManageTours.jsx
+│   │       └── ManageBookings.jsx
+│   │
+│   ├── layouts/                 # Bố cục tổng cho từng nhóm trang
+│   │   ├── MainLayout.jsx       # Layout ngoài người dùng
+│   │   ├── AdminLayout.jsx      # Layout quản trị
+│   │   └── AuthLayout.jsx       # Layout đăng nhập/đăng ký
+│   │
+│   ├── routes/                  # Khai báo router
+│   │   ├── AppRoutes.jsx
+│   │   └── PrivateRoute.jsx
+│   │
+│   ├── services/                # Gọi API
+│   │   ├── axiosClient.js
+│   │   ├── destinationService.js
+│   │   ├── tourService.js
+│   │   ├── bookingService.js
+│   │   └── authService.js
+│   │
+│   ├── hooks/                   # Custom hooks
+│   │   ├── useAuth.js
+│   │   ├── useFetch.js
+│   │   └── useDebounce.js
+│   │
+│   ├── context/                 # Quản lý trạng thái toàn cục
+│   │   ├── AuthContext.jsx
+│   │   └── CartContext.jsx
+│   │
+│   ├── utils/                   # Hàm tiện ích
+│   │   ├── formatPrice.js
+│   │   ├── formatDate.js
+│   │   └── validateForm.js
+│   │
+│   ├── constants/               # Biến cố định
+│   │   ├── routes.js
+│   │   └── messages.js
+│   │
+│   ├── styles/                  # CSS dùng chung toàn dự án
+│   │   ├── global.css
+│   │   ├── reset.css
+│   │   └── variables.css
+│   │
+│   ├── App.jsx                  # Gốc ứng dụng
+│   └── main.jsx                 # Điểm khởi chạy React
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.mde
